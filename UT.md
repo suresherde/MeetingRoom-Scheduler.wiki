@@ -48,4 +48,5 @@ http://localhost:7001/rest/db/room/getScheduleByStartEndTime
     
  }
 
+7/ Database: CREATE DATABASE room_scheduler;
 
