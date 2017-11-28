@@ -50,3 +50,25 @@ http://localhost:7001/rest/db/room/getScheduleByStartEndTime
 
 7/ Database: CREATE DATABASE room_scheduler;
 
+8/ Add Login
+http://localhost:7002//rest/db/login/addLogin
+
+{
+       
+       "loginFName": "Shoaib",
+        "loginLName": "shan",
+        "loginName": "skhan@gmail.com",
+        "loginPassword": "password!1",
+        "loginEmail": "skhan@gmail.com",
+        "loginPhoneNo": null
+    }
+
+9/ Getall login
+http://localhost:7002//rest/db/login/getAllLogin
+
+10/ getLoginByName - validation will be performed
+{
+	"loginName": "suresh@gmail.com",
+     "loginPassword": "password!1"
+}
+
