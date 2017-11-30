@@ -71,4 +71,21 @@ http://localhost:7002//rest/db/login/getAllLogin
 	"loginName": "suresh@gmail.com",
      "loginPassword": "password!1"
 }
+11/After registering to eureka service, call to add login
+http://localhost:7003/api/user-mgt-service/rest/db/login/addLogin
+{
 
+   "loginFName": "Shoaib",
+    "loginLName": "shan",
+    "loginName": "skhan@gmail.com",
+    "loginPassword": "password!1",
+    "loginEmail": "skhan@gmail.com",
+    "loginPhoneNo": null
+}
+
+12/ to retrive room list, after the success login:
+http://localhost:7003/api/user-mgt-service/rest/db/login/getLoginByName
+{
+    "loginName": "skhan@gmail.com",
+    "loginPassword": "password!1"
+}
