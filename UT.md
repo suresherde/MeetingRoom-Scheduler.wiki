@@ -1,5 +1,6 @@
 1/ Add Rooms:
-http://localhost:7001/rest/db/room/add
+http://localhost:7001/rest/db/room/addRoom
+
 {
 	"roomName":"Chatreuse",
 	"roomStatusId":1
